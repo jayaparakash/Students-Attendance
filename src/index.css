@@ -1,20 +1,12 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
+@theme {
+  --color-primary: #1e3a8a; /* Deep blue from your images */
+}
+
+/* Custom components for your dashboard */
 @layer components {
   .btn-primary {
-    @apply bg-[#1e3a8a] text-white px-6 py-2 rounded-xl font-bold hover:bg-blue-900 transition-all shadow-lg shadow-blue-200 flex items-center justify-center gap-2;
-  }
-  
-  .feature-card {
-    @apply bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition-all hover:-translate-y-1;
+    @apply bg-primary text-white px-6 py-2 rounded-xl font-bold hover:bg-blue-900 transition-all;
   }
 }
-
-:root {
-  --primary: #1e3a8a;
-}
-
-.text-primary { color: var(--primary); }
-.bg-primary { background-color: var(--primary); }
